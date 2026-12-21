@@ -1,0 +1,19 @@
+{
+  "name": "legionvillarff-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot oficial de Discord para LegionVillarFF - Juega con Danilo",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "author": "Danilo",
+  "license": "MIT"
+}

@@ -7,8 +7,33 @@
     "version": "1.0.0",
     "social": {
       "github": "https://github.com/juega-con-danilo",
-      "contact": "juegacondanilo@email.com"
+      "contact": "juegacondanilo@email.com",
+      "discord": "https://discord.gg/TU_INVITE"
     }
+  },
+  "freefire": {
+    "playerName": "Danilo",
+    "playerId": "2833149137",
+    "clan": "LegionVillar",
+    "clanRole": "Líder LegionVillar",
+    "status": "En línea",
+    "stats": {
+      "ranked": "Top 5%",
+      "kd": "2.5 K/D",
+      "clan": "LegionVillar"
+    },
+    "schedule": {
+      "activeHours": "6PM - 12AM (hora España)",
+      "preferredModes": "Ranked, Clash Squad, Custom",
+      "communication": "Uso Discord para squads",
+      "requirements": "Ser respetuoso y jugar en equipo"
+    },
+    "instructions": [
+      "Abre Free Fire en tu móvil",
+      "Ve a Amigos → Agregar",
+      "Pega mi ID: 2833149137",
+      "¡Envía solicitud y jugamos!"
+    ]
   },
   "categories": [
     {

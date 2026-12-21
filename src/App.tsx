@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Gamepad2, Users, Clock, Star, Filter, Calendar, Trophy, Sparkles, ChevronDown, Search } from 'lucide-react';
+import FFWidget from './components/FFWidget';
+import PlayWithDanilo from './components/PlayWithDanilo';
 
 interface Game {
   id: number;
@@ -37,7 +39,17 @@ interface SiteData {
     description: string;
     author: string;
     version: string;
-    social: { github: string; contact: string };
+    social: { github: string; contact: string; discord: string };
+  };
+  freefire: {
+    playerName: string;
+    playerId: string;
+    clan: string;
+    clanRole: string;
+    status: string;
+    stats: { ranked: string; kd: string; clan: string };
+    schedule: { activeHours: string; preferredModes: string; communication: string; requirements: string };
+    instructions: string[];
   };
   categories: Category[];
   games: Game[];
@@ -56,7 +68,7 @@ export default function App() {
     fetch('/data/games.json')
       .then(res => res.json())
       .then(json => setData(json))
-      .catch(err => console.error('Error loading games data:', err));
+      .catch(err => console.error('Error loading games:', err));
   }, []);
 
   const filteredGames = data?.games.filter(game => {
@@ -69,10 +81,10 @@ export default function App() {
 
   const getDifficultyColor = (difficulty: string) => {
     switch (difficulty) {
-      case 'Fácil': return 'bg-green-100 text-green-700 border-green-200';
-      case 'Intermedio': return 'bg-yellow-100 text-yellow-700 border-yellow-200';
-      case 'Avanzado': return 'bg-red-100 text-red-700 border-red-200';
-      default: return 'bg-gray-100 text-gray-700 border-gray-200';
+      case 'Fácil': return 'bg-green-100/20 text-green-300 border-green-400/20';
+      case 'Intermedio': return 'bg-yellow-100/20 text-yellow-300 border-yellow-400/20';
+      case 'Avanzado': return 'bg-red-100/20 text-red-300 border-red-400/20';
+      default: return 'bg-gray-100/20 text-gray-300 border-gray-400/20';
     }
   };
 
@@ -92,8 +104,28 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white">
+      {/* Navigation */}
+      <nav className="sticky top-0 z-40 bg-slate-900/80 backdrop-blur-md border-b border-white/10">
+        <div className="container mx-auto px-4 py-3 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <span className="text-2xl">🎮</span>
+            <span className="text-lg font-bold bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent">
+              {data.site.name}
+            </span>
+          </div>
+          <div className="hidden md:flex items-center gap-6">
+            <a href="#inicio" className="text-gray-300 hover:text-white transition-colors text-sm">Inicio</a>
+            <a href="#juegos" className="text-gray-300 hover:text-white transition-colors text-sm">Juegos</a>
+            <a href="#jugar" className="text-gray-300 hover:text-cyan-400 transition-colors text-sm flex items-center gap-1">
+              <Gamepad2 className="w-4 h-4" /> Jugar
+            </a>
+            <a href="#horario" className="text-gray-300 hover:text-white transition-colors text-sm">Horario</a>
+          </div>
+        </div>
+      </nav>
+
       {/* Hero Section */}
-      <header className="relative overflow-hidden">
+      <header id="inicio" className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-purple-600/20 via-blue-600/20 to-pink-600/20"></div>
         <div className="absolute inset-0">
           {[...Array(20)].map((_, i) => (
@@ -171,8 +203,20 @@ export default function App() {
         </div>
       </header>
 
-      {/* Categories Section */}
-      <section className="container mx-auto px-4 py-12">
+      {/* ===== PLAY WITH DANILO SECTION ===== */}
+      <PlayWithDanilo
+        playerName={data.freefire.playerName}
+        playerId={data.freefire.playerId}
+        clan={data.freefire.clan}
+        clanRole={data.freefire.clanRole}
+        stats={data.freefire.stats}
+        schedule={data.freefire.schedule}
+        instructions={data.freefire.instructions}
+        discordUrl={data.site.social.discord}
+      />
+
+      {/* Categories & Games Section */}
+      <section id="juegos" className="container mx-auto px-4 py-12">
         <motion.h2
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -290,7 +334,7 @@ export default function App() {
       </section>
 
       {/* Schedule Section */}
-      <section className="container mx-auto px-4 py-12">
+      <section id="horario" className="container mx-auto px-4 py-12">
         <motion.button
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
@@ -450,6 +494,14 @@ export default function App() {
               GitHub
             </a>
             <a
+              href={data.site.social.discord}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-[#5865F2] transition-colors"
+            >
+              💬 Discord
+            </a>
+            <a
               href={`mailto:${data.site.social.contact}`}
               className="text-gray-400 hover:text-white transition-colors"
             >
@@ -461,6 +513,16 @@ export default function App() {
           </p>
         </div>
       </footer>
+
+      {/* Free Fire Floating Widget */}
+      <FFWidget
+        playerName={data.freefire.playerName}
+        playerId={data.freefire.playerId}
+        clan={data.freefire.clan}
+        status={data.freefire.status}
+        discordUrl={data.site.social.discord}
+        instructions={data.freefire.instructions}
+      />
     </div>
   );
 }
