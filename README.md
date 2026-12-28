@@ -14,7 +14,6 @@ Página web oficial de **LegionVillarFF** - Juega con Danilo en Free Fire.
 - ✅ Bot de Discord automatizado
 - ✅ Integración con Discord webhooks
 - ✅ Sin registro para usuarios
-- ✅ Panel admin solo para el propietario
 
 ## 📁 Estructura del Proyecto
 
@@ -128,6 +127,7 @@ Ve a tu sitio en Netlify → Site settings → Environment variables y añade:
 
 ```
 DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/TU_WEBHOOK
+ADMIN_SECRET=una-clave-larga-que-solo-tu-conozcas
 ```
 
 ## 🎮 Configuración del Bot de Discord
