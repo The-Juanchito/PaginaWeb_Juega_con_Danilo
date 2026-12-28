@@ -14,7 +14,7 @@ module.exports = {
         { name: '❓ !ayuda', value: 'Mostrar esta ayuda', inline: false }
       )
       .addFields(
-        { name: '🌐 Página web', value: '[juegacondanilo.netlify.app](https://juegacondanilo.netlify.app)', inline: false },
+        { name: '🌐 Página web', value: process.env.SITE_URL || 'Pronto', inline: false },
         { name: '💬 Soporte', value: 'Contacta a Danilo en el servidor', inline: false }
       )
       .setFooter({ text: 'LegionVillarFF — Juega con Danilo' })

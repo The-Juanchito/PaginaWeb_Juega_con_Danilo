@@ -1,7 +1,13 @@
-// Permite enviar notificaciones a Discord desde el panel admin
-exports.handler = async (event) => {
+// Envía notificaciones a Discord. Requiere el encabezado x-admin-secret
+// con el mismo valor que la variable ADMIN_SECRET de Netlify.
+export const handler = async (event) => {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method Not Allowed' };
+  }
+
+  const secret = process.env.ADMIN_SECRET;
+  if (!secret || event.headers['x-admin-secret'] !== secret) {
+    return { statusCode: 401, body: JSON.stringify({ error: 'No autorizado' }) };
   }
 
   const webhookUrl = process.env.DISCORD_WEBHOOK_URL;

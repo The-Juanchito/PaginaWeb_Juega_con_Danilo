@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "typecheck": "tsc --noEmit",
-    "deploy": "node deploy.js",
+    "deploy": "node deploy.cjs",
     "deploy:quick": "git add . && git commit -m '⚡ Update' && git push",
     "bot": "cd discord-bot && npm start",
     "bot:install": "cd discord-bot && npm install",

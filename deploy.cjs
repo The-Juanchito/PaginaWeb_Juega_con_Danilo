@@ -97,6 +97,7 @@ try {
 }
 
 try {
+  run('npm run build');
   run('netlify deploy --prod --dir=dist');
   log(COLORS.green, '\n✅ ¡DESPLIEGUE COMPLETADO!');
 } catch {

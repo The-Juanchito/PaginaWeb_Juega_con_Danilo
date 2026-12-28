@@ -4,7 +4,7 @@ module.exports = {
   data: { name: 'misiones' },
   async execute(message, args, client) {
     try {
-      const response = await fetch('https://juegacondanilo.netlify.app/.netlify/functions/admin-missions');
+      const response = await fetch(`${process.env.SITE_URL}/data/missions.json`);
       const data = await response.json();
 
       if (!data.missions || data.missions.length === 0) {
