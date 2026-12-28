@@ -1,0 +1,257 @@
+{
+  "site": {
+    "name": "Juega con Danilo",
+    "tagline": "¡Diversión sin límites!",
+    "description": "Descubre los mejores juegos y actividades para compartir momentos increíbles con Danilo. Desde juegos de mesa hasta aventuras digitales, aquí encontrarás todo lo necesario para pasar un rato genial.",
+    "author": "Danilo",
+    "version": "1.0.0",
+    "social": {
+      "github": "https://github.com/juega-con-danilo",
+      "contact": "juegacondanilo@email.com",
+      "discord": "https://discord.gg/TU_INVITE"
+    }
+  },
+  "freefire": {
+    "playerName": "Danilo",
+    "playerId": "2833149137",
+    "clan": "LegionVillar",
+    "clanRole": "Líder LegionVillar",
+    "status": "En línea",
+    "stats": {
+      "ranked": "Top 5%",
+      "kd": "2.5 K/D",
+      "clan": "LegionVillar"
+    },
+    "schedule": {
+      "activeHours": "6PM - 12AM (hora España)",
+      "preferredModes": "Ranked, Clash Squad, Custom",
+      "communication": "Uso Discord para squads",
+      "requirements": "Ser respetuoso y jugar en equipo"
+    },
+    "instructions": [
+      "Abre Free Fire en tu móvil",
+      "Ve a Amigos → Agregar",
+      "Pega mi ID: 2833149137",
+      "¡Envía solicitud y jugamos!"
+    ]
+  },
+  "categories": [
+    {
+      "id": "mesa",
+      "name": "Juegos de Mesa",
+      "icon": "🎲",
+      "color": "#8B5CF6",
+      "description": "Juegos clásicos para disfrutar en familia"
+    },
+    {
+      "id": "digital",
+      "name": "Juegos Digitales",
+      "icon": "🎮",
+      "color": "#3B82F6",
+      "description": "Aventuras y desafíos en pantalla"
+    },
+    {
+      "id": "exterior",
+      "name": "Juegos al Aire Libre",
+      "icon": "⚽",
+      "color": "#10B981",
+      "description": "Actividades para disfrutar al aire libre"
+    },
+    {
+      "id": "creatividad",
+      "name": "Juegos Creativos",
+      "icon": "🎨",
+      "color": "#F59E0B",
+      "description": "Despierta tu imaginación y creatividad"
+    },
+    {
+      "id": "trivia",
+      "name": "Trivia y Conocimiento",
+      "icon": "🧠",
+      "color": "#EF4444",
+      "description": "Pon a prueba tus conocimientos"
+    },
+    {
+      "id": "musica",
+      "name": "Música y Baile",
+      "icon": "🎵",
+      "color": "#EC4899",
+      "description": "Ritmo y diversión garantizada"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "title": "Maratón de Monopoly",
+      "category": "mesa",
+      "difficulty": "Intermedio",
+      "players": "2-6",
+      "duration": "60-120 min",
+      "description": "El clásico juego de compra y venta de propiedades. ¡Construye tu imperio y lleva a la bancarrota a tus rivales!",
+      "image": "🏠",
+      "rating": 4.8,
+      "tags": ["estrategia", "familiar", "clásico"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Torneo de Ajedrez",
+      "category": "mesa",
+      "difficulty": "Avanzado",
+      "players": "2",
+      "duration": "30-90 min",
+      "description": "El juego de estrategia por excelencia. Demuestra tu habilidad táctica en este emocionante enfrentamiento.",
+      "image": "♟️",
+      "rating": 4.9,
+      "tags": ["estrategia", "mental", "competitivo"],
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Minecraft Aventura",
+      "category": "digital",
+      "difficulty": "Fácil",
+      "players": "1-8",
+      "duration": "Ilimitado",
+      "description": "Construye, explora y sobrevive en un mundo infinito de bloques. ¡La creatividad no tiene límites!",
+      "image": "⛏️",
+      "rating": 4.7,
+      "tags": ["construcción", "exploración", "multijugador"],
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Fútbol en el Parque",
+      "category": "exterior",
+      "difficulty": "Fácil",
+      "players": "4-22",
+      "duration": "45-90 min",
+      "description": "El deporte rey para disfrutar al aire libre. Reúne a tus amigos y organiza un partido épico.",
+      "image": "⚽",
+      "rating": 4.6,
+      "tags": ["deporte", "equipo", "aire libre"],
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Pintura y Arte Libre",
+      "category": "creatividad",
+      "difficulty": "Fácil",
+      "players": "1-10",
+      "duration": "30-60 min",
+      "description": "Expresa tu lado artístico con pinturas, colores y mucha imaginación. ¡Crea obras maestras!",
+      "image": "🖌️",
+      "rating": 4.5,
+      "tags": ["arte", "relajante", "expresión"],
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Quiz de Cultura General",
+      "category": "trivia",
+      "difficulty": "Intermedio",
+      "players": "2-10",
+      "duration": "20-40 min",
+      "description": "¿Cuánto sabes del mundo? Pon a prueba tus conocimientos en ciencia, historia, geografía y más.",
+      "image": "❓",
+      "rating": 4.4,
+      "tags": ["conocimiento", "competitivo", "educativo"],
+      "featured": true
+    },
+    {
+      "id": 7,
+      "title": "Karaoke Nocturno",
+      "category": "musica",
+      "difficulty": "Fácil",
+      "players": "2-20",
+      "duration": "60-120 min",
+      "description": "¡Canta tus canciones favoritas y demuestra tu talento vocal! Diversión asegurada para todos.",
+      "image": "🎤",
+      "rating": 4.8,
+      "tags": ["música", "diversión", "grupo"],
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Scrabble Challenge",
+      "category": "mesa",
+      "difficulty": "Intermedio",
+      "players": "2-4",
+      "duration": "45-60 min",
+      "description": "Forma palabras y acumula puntos. Un desafío perfecto para los amantes del lenguaje.",
+      "image": "🔤",
+      "rating": 4.3,
+      "tags": ["palabras", "estrategia", "familiar"],
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "Among Us Party",
+      "category": "digital",
+      "difficulty": "Fácil",
+      "players": "4-10",
+      "duration": "15-30 min",
+      "description": "¿Quién es el impostor? Descubre al traidor antes de que sea demasiado tarde en este juego de deducción.",
+      "image": "🚀",
+      "rating": 4.6,
+      "tags": ["deducción", "social", "multijugador"],
+      "featured": true
+    },
+    {
+      "id": 10,
+      "title": "Búsqueda del Tesoro",
+      "category": "exterior",
+      "difficulty": "Intermedio",
+      "players": "4-15",
+      "duration": "30-60 min",
+      "description": "Sigue las pistas y resuelve los acertijos para encontrar el tesoro escondido. ¡Aventura pura!",
+      "image": "🗺️",
+      "rating": 4.7,
+      "tags": ["aventura", "pistas", "equipo"],
+      "featured": false
+    },
+    {
+      "id": 11,
+      "title": "Origami Master",
+      "category": "creatividad",
+      "difficulty": "Intermedio",
+      "players": "1-6",
+      "duration": "30-45 min",
+      "description": "Aprende a crear figuras increíbles con papel. Desde grullas hasta dragones, ¡todo es posible!",
+      "image": "🦢",
+      "rating": 4.4,
+      "tags": ["manualidades", "paciencia", "arte"],
+      "featured": false
+    },
+    {
+      "id": 12,
+      "title": "Batalla de Ritmos",
+      "category": "musica",
+      "difficulty": "Intermedio",
+      "players": "2-6",
+      "duration": "30-45 min",
+      "description": "Crea ritmos, compite en batallas de beatbox y demuestra quién tiene el mejor flow musical.",
+      "image": "🥁",
+      "rating": 4.5,
+      "tags": ["ritmo", "competitivo", "creatividad"],
+      "featured": false
+    }
+  ],
+  "schedule": {
+    "weekly": [
+      { "day": "Lunes", "activity": "Noche de Juegos de Mesa", "time": "19:00" },
+      { "day": "Martes", "activity": "Torneo Digital", "time": "18:00" },
+      { "day": "Miércoles", "activity": "Trivia Night", "time": "20:00" },
+      { "day": "Jueves", "activity": "Tarde Creativa", "time": "16:00" },
+      { "day": "Viernes", "activity": "Karaoke & Música", "time": "21:00" },
+      { "day": "Sábado", "activity": "Deportes al Aire Libre", "time": "10:00" },
+      { "day": "Domingo", "activity": "Día Libre - ¡Elige tu aventura!", "time": "Todo el día" }
+    ]
+  },
+  "stats": {
+    "totalGames": 12,
+    "totalCategories": 6,
+    "totalPlayers": "1-22",
+    "avgRating": 4.6
+  }
+}
