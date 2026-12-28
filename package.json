@@ -1,11 +1,18 @@
 {
-  "name": "sandbox-workspace",
+  "name": "pagina-juega-con-danilo-ff",
   "private": true,
+  "version": "1.0.0",
+  "description": "⚡ Página oficial Juega con Danilo FF - LegionVillarFF",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "node deploy.js",
+    "deploy:quick": "git add . && git commit -m '⚡ Update' && git push",
+    "bot": "cd discord-bot && npm start",
+    "bot:install": "cd discord-bot && npm install",
+    "gen:hash": "node -e \"console.log(require('crypto').createHash('sha256').update(process.argv[1]).digest('hex'))\""
   },
   "dependencies": {
     "@dnd-kit/core": "^6.1.0",
@@ -32,5 +39,7 @@
     "tailwindcss": "^4.1.7",
     "typescript": "^5.7.0",
     "vite": "^6.3.5"
-  }
+  },
+  "author": "Danilo",
+  "license": "MIT"
 }
